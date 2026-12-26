@@ -19,7 +19,7 @@
 
 ## 👨‍💻 About Me
 
-DevOps Engineer with 5+ years of experience working with cloud infrastructure,
+DevOps Engineer with 3+ years of experience working with cloud infrastructure,
 CI/CD, containerization, Kubernetes and infrastructure automation.
 
 I focus on building reliable, scalable and automated environments using AWS,
